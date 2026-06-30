@@ -1,0 +1,249 @@
+//Data de Inicio: 28/06/2026//
+//Data de Termino: 29/06/2026//
+import java.util.Scanner;
+class Main {
+    static Scanner sc = new Scanner (System.in);
+    static boolean encerrar = false;
+    public static void main(String[] args) {
+        System.out.println("===========BEM VINDO AO DELIVERY DO SIMON===========");
+        System.out.println("");
+        int sixseven = 0;
+        while(sixseven != 1 && sixseven != 2){
+        System.out.println("VOCE JA TEM UMA CONTA?\n1 - Sim\n2 - Nao");
+         sixseven = sc.nextInt();}
+        cadastro(sixseven);
+        System.out.println("");
+        int menu = 0;
+        while(menu != 4 && !encerrar){
+        System.out.println("====MENU====");
+        System.out.println("1 - Sucos\n2 - Comidas\n3 - Sobremesas\n4 - Sair");
+        menu = sc.nextInt();
+         if(menu != 4){
+        menu(menu);}}
+        System.out.println(":D");
+    }
+    static void cadastro(int sixseven){
+        if(sixseven == 1){
+            System.out.println("FACA LOGIN PARA ENTRAR:");
+            System.out.println("");
+            System.out.println("Digite o seu gmail: ");
+            String a = sc.nextLine();
+            String gmail = sc.nextLine();
+            System.out.println("Digite a sua senha: ");
+            int senha = sc.nextInt();
+            System.out.println("BEM VINDO DE VOLTA!");}
+            
+        else if(sixseven == 2){
+            System.out.println("FACA SEU CADASTRO!");
+            System.out.println("Digite o seu gmail: ");
+            String a = sc.nextLine();
+            String gmail = sc.nextLine();
+            System.out.println("Digite uma senha: ");
+            int senha = sc.nextInt();
+            System.out.println("Como voce deseja ser chamado(a)?");
+            String c = sc.nextLine();
+            String nome = sc.nextLine();
+            System.out.printf("Seja Bem Vindo %s! Espero que goste dos nossos servicos!", nome);}
+    }
+    static void menu(int menu){
+        switch(menu){
+            case 1:
+                System.out.println("====BEM VINDO A PARTE DOS SUCOS====");
+                System.out.println("");
+                System.out.println("1 - Refrigerante R$ 3.50\n2 - Suco de Laranja R$ 3.00\n3 - Suco de Maracuja R$ 3.00\n4 - Cafe R$ 2,00\n5 - Voltar");
+                int suco = sc.nextInt();
+                    if(suco == 1){
+                        System.out.println("Voce selecionou 1 Refrigerante. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(suco == 2){
+                        System.out.println("Voce selecionou 1 Suco de Laranja. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}} 
+                                
+                     else if(suco == 3){
+                        System.out.println("Voce selecionou 1 Suco de Maracuja. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(suco == 4){
+                        System.out.println("Voce selecionou 1 Cafe. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                             if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                break;
+            case 2:
+                System.out.println("====BEM VINDO A PARTE DAS COMIDAS====");
+                System.out.println("");
+                System.out.println("1 - Hamburguer R$ 7.50\n2 - Hot Dog R$ 4.50\n3 - Batata Frita R$ 3.00\n4 - Pizza Grande R$ 15,00\n5 - Voltar");
+                int comida = sc.nextInt();
+                    if(comida == 1){
+                        System.out.println("Voce selecionou 1 Hamburguer. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(comida == 2){
+                        System.out.println("Voce selecionou 1 Hot Dog. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}} 
+                                
+                     else if(comida == 3){
+                        System.out.println("Voce selecionou 1 Batata Frita. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(comida == 4){
+                        System.out.println("Voce selecionou 1 Pizza Grande. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                break;
+    
+            case 3:
+                System.out.println("====BEM VINDO A PARTE DAS SOBREMESAS====");
+                System.out.println("");
+                System.out.println("1 - Pudim R$ 3.50\n2 - Acai R$ 5.50\n3 - Fatia de Bolo de Chocolate R$ 4.00\n4 - Mussi de Maracuja R$ 4,00\n5 - Voltar");
+                int sobremesa = sc.nextInt();
+                    if(sobremesa == 1){
+                        System.out.println("Voce selecionou 1 Pudim. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(sobremesa == 2){
+                        System.out.println("Voce selecionou 1 Acai. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}} 
+                                
+                     else if(sobremesa == 3){
+                        System.out.println("Voce selecionou 1 Fatia de Bolo de Chocolate. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+                                
+                    else if(sobremesa == 4){
+                        System.out.println("Voce selecionou 1 Mussi de Maracuja. Deseja mais alguma coisa?\n1 - Sim\n2 - Nao");
+                        int sn = sc.nextInt();
+                            if(sn == 2){
+                                System.out.println("");
+                                System.out.println("Qual sera a forma de pagamento?\n1 - Pix\n2 - Debito\n3 - Credito\n4 - Cancelar Pedido");
+                                int pagamento = sc.nextInt();
+                                if(pagamento == 4){
+                                    System.out.println("E uma pena, volte sempre!");
+                                }
+                                else{
+                                System.out.println("Obrigado pela preferencia, volte Sempre!");
+                                    encerrar = true;
+                                }}}
+    break;
+    
+}                    
+    }
+}
